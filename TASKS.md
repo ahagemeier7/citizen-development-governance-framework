@@ -8,14 +8,16 @@ Este arquivo acompanha a implementação do [CITIZEN_DEVELOPMENT_FRAMEWORK.md](.
 
 ## 0. Alinhamento e convenções
 
-- [ ] **T01 - Definir convenções do repositório** (`Pendente`)
+- [x] **T01 - Definir convenções do repositório** (`Concluída`)
   - Decidir linguagem e SDK para o servidor MCP, estrutura de pacote, versão mínima de runtime e ferramentas de teste.
   - Definir convenções para identificadores, versões e metadados de skills, políticas e itens do catálogo.
   - **Resultado esperado:** decisões registradas e revisadas antes de iniciar a implementação do servidor.
 
-- [ ] **T02 - Definir o fluxo de aprovação e manutenção** (`Pendente`)
+- [x] **T02 - Definir o fluxo de aprovação e manutenção** (`Concluída`)
   - Identificar quem pode propor, revisar e aprovar conteúdo e como mudanças e itens obsoletos serão tratados.
   - **Resultado esperado:** processo acordado; não presumir papéis ou aprovações corporativas.
+
+As decisões e o processo proposto estão registrados em [task_0.md](./tasks/task_0.md). A governança corporativa permanece sujeita à validação da organização; a conclusão destas tarefas não representa aprovação de conteúdo corporativo.
 
 ## 1. Skills e políticas
 
@@ -63,6 +65,6 @@ Este arquivo acompanha a implementação do [CITIZEN_DEVELOPMENT_FRAMEWORK.md](.
   - Cobrir carregamento, validação, identificadores inválidos, comportamento das ferramentas e limites de acesso.
   - **Resultado esperado:** verificações reproduzíveis e documentação consistente com o comportamento implementado.
 
-## Proxima tarefa
+## Próxima tarefa
 
-Começar por **T01 - Definir convenções do repositório**. Confirmar as escolhas com o responsável antes de adicionar dependências ou implementar o servidor.
+Começar por **T03 - Definir o formato padrão de uma skill**.
