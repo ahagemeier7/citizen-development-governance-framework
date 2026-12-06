@@ -1,5 +1,12 @@
-Metadados
-nome-da-skill
+---
+name: nome-da-skill
+description: Descreva o que a skill faz e quando deve ser utilizada.
+metadata:
+  id: skill.dominio.nome
+  version: "1.0.0"
+  status: draft
+  maintainer: responsavel-pela-manutencao
+---
 
 Nome da skill
 

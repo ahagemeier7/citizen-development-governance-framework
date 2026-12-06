@@ -16,6 +16,7 @@ The MCP server is the controlled interface through which AI discovers and retrie
 citizen-development-framework/
 ├── skills/
 │   ├── registry.yaml
+│   ├── skill_template.md
 │   ├── citizen-development/
 │   │   └── SKILL.md
 │   ├── software-architecture/
@@ -37,9 +38,6 @@ citizen-development-framework/
 │           ├── openapi.yaml
 │           ├── integration-guide.md
 │           └── examples/
-├── templates/
-│   └── example-application/
-│       └── README.md
 ├── mcp_server/
 │   ├── server.py
 │   ├── instructions.md
@@ -69,6 +67,8 @@ The main citizen-development skill should coordinate other skills. Additional sk
 
 Use a `SKILL.md` file per skill and a registry for discoverability. Avoid duplicating changing technology lists or security rules inside prompts. Retrieve those from the corresponding catalogs and policies.
 
+Use `skills/skill_template.md` as the structural reference for creating skills manually or with AI assistance. It is not an executable skill and must not be registered or exposed as one through MCP. Each skill has its own directory containing `SKILL.md`; its YAML frontmatter `name` matches the directory name, while `metadata.id` is the framework's stable, location-independent identifier. Complete the description, semantic version, status, and maintainer for each skill, and reference policies, catalog entries, and related skills by stable identifier.
+
 A skill returned through MCP is retrieved context, not automatically an installed native ChatGPT or Codex skill.
 
 ### `policies/` — What is required or permitted
@@ -82,10 +82,6 @@ Policies should have stable identifiers and versions. Their actual values must b
 Maintain the inventory of approved languages, frameworks, libraries and corporate services. API-specific directories should contain metadata, OpenAPI contracts, authentication and permission requirements, integration instructions and safe examples.
 
 Describe how future applications should use the corporate integration gateway here. Document the approved interface, not private backend implementation or credentials. Use placeholders for unknown endpoints and identity providers. Do not invent services.
-
-### `templates/` — Reusable starting points
-
-Store approved software skeletons, example configurations and reusable integration patterns. Templates should eventually make standard development easier than starting from scratch. Begin with placeholders or a small illustrative template; actual application stacks are not yet decided.
 
 ### `mcp_server/` — The AI-facing controller
 
@@ -108,7 +104,6 @@ Suggested initial tools:
 | `get_development_profile(application_type)` | Compose relevant skills, policies and technology choices |
 | `list_services()` | Discover documented corporate integrations |
 | `get_api_specification(api_id)` | Retrieve an approved API contract and associated integration guidance |
-| `get_template(template_id)` | Retrieve a registered software template or its documentation |
 
 Tool names are proposals. Keep the initial surface small. Distinguish tools that explain how to integrate from future tools that actually execute corporate operations.
 
@@ -133,7 +128,7 @@ Tool handlers
     ↕
 Core logic
     ↕
-Skills / Policies / Catalog / Templates
+Skills / Policies / Catalog
 ```
 
 For example, an employee asks AI to create an internal application requiring authentication and corporate data. AI can call the development-profile tool, retrieve the authentication skill and policy, discover an approved service and retrieve its API contract. It then uses that information to generate the application.
@@ -142,7 +137,7 @@ The framework should guide AI toward the corporate integration gateway rather th
 
 ## 5. Design principles
 
-- Skills describe workflows; policies define requirements; catalogs describe available technologies and services; templates provide reusable examples.
+- Skills describe workflows; policies define requirements; catalogs describe available technologies and services.
 - Keep each definition in one authoritative place and reference it from other components.
 - Keep MCP transport separate from content and business logic.
 - Make adding a skill, policy or service primarily a configuration change.

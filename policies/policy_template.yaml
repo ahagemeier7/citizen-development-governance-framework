@@ -1,0 +1,17 @@
+# Modelo estrutural: não é uma política nem um requisito corporativo aprovado.
+# Preencha os campos ao criar uma política; não registre este modelo no MCP.
+id: policy.dominio.nome
+name: Nome da política
+description: Finalidade da política.
+version: "0.1.0"
+status: draft
+maintainer: responsavel-pela-manutencao
+
+scope:
+  description: Situações e aplicações às quais a política se aplica.
+
+requirements:
+  - id: req.nome-do-requisito
+    description: Descrição do requisito a ser definido pelo TI.
+
+references: []

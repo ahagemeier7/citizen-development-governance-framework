@@ -21,20 +21,23 @@ As decisões e o processo proposto estão registrados em [task_0.md](./tasks/tas
 
 ## 1. Skills e políticas
 
-- [ ] **T03 - Definir o formato padrão de uma skill** (`Pendente`)
+- [x] **T03 - Definir o formato padrão de uma skill** (`Concluída`)
   - Especificar quando usar, fluxo recomendado, referências a políticas/catálogos e como agir quando faltar informação.
   - **Resultado esperado:** estrutura reutilizável, sem duplicar regras que pertencem a políticas ou catálogos.
 
-- [ ] **T04 - Escrever a skill principal de citizen development** (`Pendente`)
+- [x] **T04 - Escrever a skill principal de citizen development** (`Concluída`)
   - Definir o fluxo geral do assistente e como ele consulta skills especializadas, políticas e catálogos.
   - **Resultado esperado:** `skills/citizen-development/SKILL.md`, revisado pelo responsável do projeto.
 
-- [ ] **T05 - Definir o formato e ciclo de vida das políticas** (`Pendente`)
+- [x] **T05 - Definir o formato e ciclo de vida das políticas** (`Concluída`)
   - Definir identificadores, versões, campos obrigatórios, validação e processo de aprovação.
+  - Decisão sobre metadados: cada política terá no próprio arquivo YAML os campos `id`, `name`, `description`, `version`, `status` e `maintainer`, seguindo as convenções de identificador, SemVer e status da T01 e T02.
+  - Formato e ciclo de vida registrados em [task_2.md](./tasks/task_2.md), com modelo em [policy_template.yaml](./policies/policy_template.yaml).
   - **Resultado esperado:** esquema acordado; requisitos reais serão adicionados somente quando fornecidos/aprovados por TI.
 
-- [ ] **T06 - Definir e priorizar skills especializadas** (`Pendente`)
+- [x] **T06 - Definir e priorizar skills especializadas** (`Concluída`)
   - Avaliar arquitetura, autenticação e integrações corporativas; decidir quais outras áreas são necessárias e em que ordem.
+  - Sugestões de skills, prioridades iniciais e temas de políticas documentadas no [README.md](./README.md), para adaptação a cada organização.
   - **Resultado esperado:** escopo inicial priorizado; não criar instruções corporativas fictícias.
 
 ## 2. Catálogos e templates
@@ -67,4 +70,4 @@ As decisões e o processo proposto estão registrados em [task_0.md](./tasks/tas
 
 ## Próxima tarefa
 
-Começar por **T03 - Definir o formato padrão de uma skill**.
+Começar por **T07 - Definir o catálogo de tecnologias**.
