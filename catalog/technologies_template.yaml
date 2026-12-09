@@ -1,0 +1,76 @@
+
+schema_version: "1.0"
+
+id: catalog.technology.api
+kind: technology-catalog
+category: api
+
+name: API Technologies
+description: Tecnologias para desenvolvimento de APIs.
+
+version: "0.1.0"
+status: draft
+owner: null
+updated_at: null
+
+technologies:
+  - id: technology.api.example-a
+    name: Example A
+    description: Descrição da tecnologia.
+    approval_status: not_evaluated
+
+    versions:
+      scheme: null
+      approved: []
+      recommended: null
+      excluded: []
+
+    usage:
+      use_cases: []
+      conditions: []
+      restrictions: []
+
+    documentation:
+      official_url: null
+      internal_url: null
+
+    references: []
+
+    approval:
+      approved_by: null
+      approved_at: null
+
+    lifecycle:
+      status: draft
+      superseded_by: null
+
+  - id: technology.api.example-b
+    name: Example B
+    description: Descrição da tecnologia.
+    approval_status: not_evaluated
+
+    versions:
+      scheme: null
+      approved: []
+      recommended: null
+      excluded: []
+
+    usage:
+      use_cases: []
+      conditions: []
+      restrictions: []
+
+    documentation:
+      official_url: null
+      internal_url: null
+
+    references: []
+
+    approval:
+      approved_by: null
+      approved_at: null
+      reference: null
+
+    lifecycle:
+      status: draft
+      superseded_by: null
