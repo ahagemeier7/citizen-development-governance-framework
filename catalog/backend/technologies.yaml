@@ -1,0 +1,15 @@
+schema_version: "1.0"
+
+id: catalog.technology.backend
+kind: technology-catalog
+category: backend
+
+name: Backend
+description: Tecnologias relacionadas ao desenvolvimento backend.
+
+version: "0.1.0"
+status: draft
+maintainer: responsavel-pela-manutencao
+updated_at: null
+
+technologies: []

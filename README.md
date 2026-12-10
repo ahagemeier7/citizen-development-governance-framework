@@ -55,4 +55,4 @@ Políticas reais devem ser fornecidas ou aprovadas pelos responsáveis da organi
 - [Visão e arquitetura propostas](CITIZEN_DEVELOPMENT_FRAMEWORK.md).
 - [Tarefas e andamento](TASKS.md).
 - [Convenções e processo de manutenção](tasks/task_0.md).
-- [Formato e ciclo de vida das políticas](tasks/task_2.md).
+- [Skills e políticas](tasks/task_1.md).

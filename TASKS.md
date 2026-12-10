@@ -32,7 +32,7 @@ As decisões e o processo proposto estão registrados em [task_0.md](./tasks/tas
 - [x] **T05 - Definir o formato e ciclo de vida das políticas** (`Concluída`)
   - Definir identificadores, versões, campos obrigatórios, validação e processo de aprovação.
   - Decisão sobre metadados: cada política terá no próprio arquivo YAML os campos `id`, `name`, `description`, `version`, `status` e `maintainer`, seguindo as convenções de identificador, SemVer e status da T01 e T02.
-  - Formato e ciclo de vida registrados em [task_2.md](./tasks/task_2.md), com modelo em [policy_template.yaml](./policies/policy_template.yaml).
+  - Formato e ciclo de vida registrados em [task_1.md](./tasks/task_1.md), com modelo em [policy_template.yaml](./policies/policy_template.yaml).
   - **Resultado esperado:** esquema acordado; requisitos reais serão adicionados somente quando fornecidos/aprovados por TI.
 
 - [x] **T06 - Definir e priorizar skills especializadas** (`Concluída`)
@@ -42,32 +42,41 @@ As decisões e o processo proposto estão registrados em [task_0.md](./tasks/tas
 
 ## 2. Catálogos e templates
 
-- [ ] **T07 - Definir o catálogo de tecnologias** (`Pendente`)
+- [x] **T07 - Definir o catálogo de tecnologias** (`Concluída`)
   - Acordar formato, metadados e processo para registrar tecnologias aprovadas.
   - **Resultado esperado:** estrutura pronta para receber dados aprovados, sem escolher tecnologias por conta própria.
+  - Estrutura, template e catálogos vazios por categoria registrados em [task_2.md](./tasks/task_2.md).
 
-- [ ] **T08 - Definir o formato do catálogo de serviços e APIs** (`Pendente`)
+- [x] **T08 - Definir o formato do catálogo de serviços e APIs** (`Concluída`)
   - Acordar metadados, especificações, guias de integração e tratamento de informações ausentes.
   - **Resultado esperado:** estrutura documentada; não inventar serviços, endpoints, provedores de identidade ou credenciais.
+  - Formato separado para serviços e APIs registrado em [task_2.md](./tasks/task_2.md).
 
-- [ ] **T09 - Definir critérios para templates** (`Pendente`)
+- [x] **T09 - Definir critérios para templates** (`Concluída`)
   - Acordar o que torna um template aprovado e quais stacks podem ser usados.
   - **Resultado esperado:** critérios definidos antes de criar um template de aplicação.
+  - Critérios de aprovação, stacks, metadados e ciclo de vida registrados em [task_2.md](./tasks/task_2.md).
 
 ## 3. Implementação do framework
 
-- [ ] **T10 - Projetar carregamento, validação e resolução de conteúdo** (`Pendente`)
+- [x] **T10 - Projetar carregamento, validação e resolução de conteúdo** (`Concluída`)
   - Definir como o framework carrega conteúdo aprovado por identificador estável e valida seus formatos.
   - **Resultado esperado:** desenho que rejeita identificadores desconhecidos e não expõe arquivos arbitrários ou segredos.
+  - Desenho registrado em [task_3.md](./tasks/task_3.md).
 
 - [ ] **T11 - Implementar operações MCP somente de leitura** (`Pendente`)
   - Implementar a superfície inicial de descoberta e recuperação de skills, políticas, catálogos, perfis e templates aprovados.
   - **Resultado esperado:** ferramentas pequenas e documentadas; sem executar operações em APIs corporativas.
 
-- [ ] **T12 - Adicionar testes e documentação de uso** (`Pendente`)
+- [ ] **T12 - Testar o funcionamento do MVP** (`Pendente`)
+  - Validar o MVP ponta a ponta em um fluxo representativo de desenvolvimento assistido.
+  - Verificar descoberta e recuperação de conteúdo aprovado, limites de acesso e ausência de execução em sistemas corporativos.
+  - **Resultado esperado:** MVP demonstrado com um fluxo reproduzível e pendências documentadas.
+
+- [ ] **T13 - Adicionar testes técnicos e documentação de uso** (`Pendente`)
   - Cobrir carregamento, validação, identificadores inválidos, comportamento das ferramentas e limites de acesso.
   - **Resultado esperado:** verificações reproduzíveis e documentação consistente com o comportamento implementado.
 
 ## Próxima tarefa
 
-Começar por **T07 - Definir o catálogo de tecnologias**.
+Começar por **T11 - Implementar operações MCP somente de leitura**.

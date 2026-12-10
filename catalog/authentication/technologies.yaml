@@ -1,0 +1,15 @@
+schema_version: "1.0"
+
+id: catalog.technology.authentication
+kind: technology-catalog
+category: authentication
+
+name: Authentication
+description: Tecnologias relacionadas a autenticação e autorização.
+
+version: "0.1.0"
+status: draft
+maintainer: responsavel-pela-manutencao
+updated_at: null
+
+technologies: []

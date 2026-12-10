@@ -1,0 +1,15 @@
+schema_version: "1.0"
+
+id: catalog.technology.databases
+kind: technology-catalog
+category: databases
+
+name: Databases
+description: Tecnologias relacionadas a bancos de dados.
+
+version: "0.1.0"
+status: draft
+maintainer: responsavel-pela-manutencao
+updated_at: null
+
+technologies: []

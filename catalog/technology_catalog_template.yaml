@@ -1,0 +1,45 @@
+schema_version: "1.0"
+
+id: catalog.technology.dominio
+kind: technology-catalog
+category: dominio
+
+name: Nome do catálogo
+description: Descrição da categoria de tecnologias.
+
+version: "0.1.0"
+status: draft
+maintainer: responsavel-pela-manutencao
+updated_at: null
+
+technologies:
+  # Example entry. Replace with approved data before activating the catalog.
+  - id: technology.dominio.nome-da-tecnologia
+    name: Nome da tecnologia
+    description: Descrição objetiva da tecnologia e de sua finalidade.
+    approval_status: not_evaluated
+
+    versions:
+      scheme: null
+      approved: []
+      recommended: null
+      excluded: []
+
+    usage:
+      use_cases: []
+      conditions: []
+      restrictions: []
+
+    documentation:
+      official_url: null
+      internal_url: null
+
+    references: []
+
+    approval:
+      approved_by: null
+      approved_at: null
+
+    lifecycle:
+      status: draft
+      superseded_by: null

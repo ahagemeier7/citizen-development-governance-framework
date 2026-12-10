@@ -1,0 +1,15 @@
+schema_version: "1.0"
+
+id: catalog.technology.frontend
+kind: technology-catalog
+category: frontend
+
+name: Frontend
+description: Tecnologias relacionadas ao desenvolvimento frontend.
+
+version: "0.1.0"
+status: draft
+maintainer: responsavel-pela-manutencao
+updated_at: null
+
+technologies: []

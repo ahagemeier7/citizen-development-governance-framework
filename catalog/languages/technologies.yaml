@@ -1,0 +1,15 @@
+schema_version: "1.0"
+
+id: catalog.technology.languages
+kind: technology-catalog
+category: languages
+
+name: Languages
+description: Linguagens de programação disponibilizadas pela organização.
+
+version: "0.1.0"
+status: draft
+maintainer: responsavel-pela-manutencao
+updated_at: null
+
+technologies: []

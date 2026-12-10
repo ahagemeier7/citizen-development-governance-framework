@@ -1,0 +1,15 @@
+schema_version: "1.0"
+
+id: catalog.technology.automation
+kind: technology-catalog
+category: automation
+
+name: Automation
+description: Tecnologias relacionadas a automação e orquestração.
+
+version: "0.1.0"
+status: draft
+maintainer: responsavel-pela-manutencao
+updated_at: null
+
+technologies: []

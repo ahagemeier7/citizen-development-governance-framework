@@ -1,0 +1,39 @@
+schema_version: "1.0"
+
+id: service.dominio.nome-do-servico
+kind: service
+
+name: Nome do serviço
+description: Descrição do serviço corporativo e de sua finalidade.
+
+version: "0.1.0"
+status: draft
+maintainer: responsavel-pela-manutencao
+updated_at: null
+
+service_type: null
+owner: null
+availability: null
+
+documentation:
+  official_url: null
+  internal_url: null
+  integration_guide: integration-guide.md
+
+authentication:
+  method: null
+  requirements: []
+
+authorization:
+  roles: []
+  permissions: []
+
+data_classification: null
+apis: []
+
+policies: []
+references: []
+
+lifecycle:
+  status: draft
+  superseded_by: null
