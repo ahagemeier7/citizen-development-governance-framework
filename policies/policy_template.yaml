@@ -12,5 +12,3 @@ scope:
 requirements:
   - id: req.nome-do-requisito
     description: Descrição do requisito a ser definido pelo TI.
-
-references: []

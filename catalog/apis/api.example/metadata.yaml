@@ -33,8 +33,3 @@ rate_limits: []
 operations: []
 
 policies: []
-references: []
-
-lifecycle:
-  status: draft
-  superseded_by: null

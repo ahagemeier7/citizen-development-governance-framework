@@ -16,8 +16,6 @@ owner: null
 availability: null
 
 documentation:
-  official_url: null
-  internal_url: null
   integration_guide: integration-guide.md
 
 authentication:
@@ -32,8 +30,5 @@ data_classification: null
 apis: []
 
 policies: []
-references: []
 
-lifecycle:
-  status: draft
-  superseded_by: null
+
